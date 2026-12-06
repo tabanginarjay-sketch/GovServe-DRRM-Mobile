@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GovServe DRRM</string>
+    <string name="title_activity_main">GovServe DRRM</string>
+    <string name="package_name">ph.gov.qc.govserve.drrm</string>
+    <string name="custom_url_scheme">ph.gov.qc.govserve.drrm</string>
+</resources>

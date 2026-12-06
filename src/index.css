@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --app-safe-top: env(safe-area-inset-top, 0px);
+  --app-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bg-page: #F4F7FC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-2: #EEF3FA;
+  --text-primary: #0B1933;
+  --text-muted: #5A6B86;
+  --border-subtle: rgba(15, 42, 95, 0.1);
+  --gov-navy: #0B1E46;
+  --gov-blue: #1D4ED8;
+  --gov-sky: #2563EB;
+}
+
+.dark {
+  --bg-page: #060D1C;
+  --bg-surface: #0D182E;
+  --bg-surface-2: #132240;
+  --text-primary: #F1F5FD;
+  --text-muted: #93A6C8;
+  --border-subtle: rgba(147, 197, 253, 0.16);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+html[data-text-scale="large"] {
+  font-size: 17px;
+}
+html[data-text-scale="xl"] {
+  font-size: 19px;
+}
+html[data-contrast="high"] {
+  --border-subtle: rgba(11, 30, 70, 0.35);
+}
+.dark[data-contrast="high"] {
+  --border-subtle: rgba(191, 219, 254, 0.42);
+}
+
+.font-heading {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+/* GovServe Royal Navy Disaster-Themed Header (Wave + Seismic + Fire Ember Accent) */
+.drrm-disaster-header {
+  background: linear-gradient(135deg, #071533 0%, #0E2A63 54%, #174094 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.drrm-fire-glow {
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.34) 0%, rgba(239, 68, 68, 0.14) 45%, transparent 72%);
+  animation: drrmGlowFloat 9s ease-in-out infinite alternate;
+}
+
+.drrm-wave-glow {
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.36) 0%, rgba(37, 99, 235, 0.16) 48%, transparent 74%);
+  animation: drrmGlowFloat 11s ease-in-out infinite alternate-reverse;
+}
+
+.drrm-wave-svg {
+  animation: drrmWaveSlide 14s linear infinite;
+}
+
+.drrm-seismic-line {
+  stroke-dasharray: 280;
+  stroke-dashoffset: 280;
+  animation: drrmSeismicPulse 4.5s ease-in-out infinite;
+}
+
+@keyframes drrmGlowFloat {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(10px, -8px, 0) scale(1.06); }
+}
+
+@keyframes drrmWaveSlide {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes drrmSeismicPulse {
+  0% { stroke-dashoffset: 280; opacity: 0.3; }
+  45% { stroke-dashoffset: 0; opacity: 0.9; }
+  100% { stroke-dashoffset: -280; opacity: 0.25; }
+}
+
+@keyframes drrmRainFall {
+  0% { transform: translate3d(18px, -28px, 0); opacity: 0; }
+  15% { opacity: 0.72; }
+  85% { opacity: 0.65; }
+  100% { transform: translate3d(-24px, 132px, 0); opacity: 0; }
+}
+
+@keyframes drrmSirenRed {
+  0%, 45% { opacity: 1; transform: scale(1.12); }
+  50%, 100% { opacity: 0.18; transform: scale(0.92); }
+}
+
+@keyframes drrmSirenBlue {
+  0%, 45% { opacity: 0.18; transform: scale(0.92); }
+  50%, 95% { opacity: 1; transform: scale(1.12); }
+  100% { opacity: 0.18; transform: scale(0.92); }
+}
+
+@keyframes drrmPuddleRipple {
+  0% { transform: scaleX(0.4) scaleY(0.4); opacity: 0.75; }
+  100% { transform: scaleX(1.6) scaleY(1.2); opacity: 0; }
+}
+
+@keyframes drrmCloudDrift {
+  0% { transform: translate3d(-12px, 0, 0); }
+  50% { transform: translate3d(14px, 0, 0); }
+  100% { transform: translate3d(-12px, 0, 0); }
+}
+
+@keyframes drrmRadarRing {
+  0% { transform: scale(0.55); opacity: 0.65; }
+  100% { transform: scale(1.75); opacity: 0; }
+}
+
+.drrm-rain-drop {
+  animation: drrmRainFall 1.05s linear infinite;
+  will-change: transform, opacity;
+}
+.drrm-siren-red {
+  animation: drrmSirenRed 0.9s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.drrm-siren-blue {
+  animation: drrmSirenBlue 0.9s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.drrm-puddle-ripple {
+  animation: drrmPuddleRipple 1.6s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.drrm-cloud-drift {
+  animation: drrmCloudDrift 11s ease-in-out infinite;
+  will-change: transform;
+}
+.drrm-radar-ring {
+  animation: drrmRadarRing 2.8s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+html[data-motion="reduced"] .drrm-fire-glow,
+html[data-motion="reduced"] .drrm-wave-glow,
+html[data-motion="reduced"] .drrm-wave-svg,
+html[data-motion="reduced"] .drrm-seismic-line,
+html[data-motion="reduced"] .drrm-rain-drop,
+html[data-motion="reduced"] .drrm-siren-red,
+html[data-motion="reduced"] .drrm-siren-blue,
+html[data-motion="reduced"] .drrm-puddle-ripple,
+html[data-motion="reduced"] .drrm-cloud-drift,
+html[data-motion="reduced"] .drrm-radar-ring {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drrm-fire-glow,
+  .drrm-wave-glow,
+  .drrm-wave-svg,
+  .drrm-seismic-line,
+  .drrm-rain-drop,
+  .drrm-siren-red,
+  .drrm-siren-blue,
+  .drrm-puddle-ripple,
+  .drrm-cloud-drift,
+  .drrm-radar-ring {
+    animation: none !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smartphone-Focused Preview Frame on Tablet & Midnight Showcase Canvas on Desktop */
+@media (min-width: 520px) and (max-width: 1023px) {
+  body {
+    background:
+      radial-gradient(circle at 20% 20%, rgba(29, 78, 216, 0.14), transparent 45%),
+      radial-gradient(circle at 80% 80%, rgba(13, 31, 63, 0.16), transparent 45%),
+      var(--bg-page);
+  }
+
+  .mobile-shell-frame {
+    max-width: 430px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 100dvh;
+    box-shadow:
+      0 0 0 1px var(--border-subtle),
+      0 28px 70px -16px rgba(11, 27, 56, 0.24);
+  }
+}
+
+@media (min-width: 1024px) {
+  .desktop-showcase-root {
+    background:
+      radial-gradient(55% 65% at 28% 22%, rgba(29, 78, 216, 0.22) 0%, transparent 62%),
+      radial-gradient(45% 55% at 78% 78%, rgba(14, 165, 233, 0.12) 0%, transparent 60%),
+      linear-gradient(155deg, #020712 0%, #061226 52%, #040B19 100%);
+  }
+}

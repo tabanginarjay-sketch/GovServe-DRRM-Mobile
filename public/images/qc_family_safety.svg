@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EFF6FF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#warm)"/>
+  <!-- Home Window -->
+  <rect x="44" y="34" width="136" height="118" rx="14" fill="#BAE6FD" stroke="#FFFFFF" stroke-width="6"/>
+  <line x1="112" y1="34" x2="112" y2="152" stroke="#FFFFFF" stroke-width="5"/>
+  <line x1="44" y1="93" x2="180" y2="93" stroke="#FFFFFF" stroke-width="5"/>
+  <!-- Filipino Family Group (Mother, Father, Child) -->
+  <g transform="translate(150,86)">
+    <!-- Father -->
+    <circle cx="86" cy="54" r="26" fill="#B97A4B"/>
+    <path d="M60 48 C60 22 112 22 112 48 Z" fill="#0F172A"/>
+    <path d="M44 156 C44 102 128 102 128 156 Z" fill="#1D4ED8"/>
+    <!-- Mother -->
+    <circle cx="256" cy="58" r="24" fill="#C68652"/>
+    <path d="M230 62 C230 24 282 24 282 62 C282 82 274 96 274 96 L238 96 C238 96 230 82 230 62 Z" fill="#1E293B"/>
+    <circle cx="256" cy="58" r="21" fill="#C68652"/>
+    <path d="M216 156 C216 104 296 104 296 156 Z" fill="#2563EB"/>
+    <!-- Child -->
+    <circle cx="172" cy="84" r="20" fill="#C68652"/>
+    <path d="M152 80 C152 58 192 58 192 80 Z" fill="#1E293B"/>
+    <path d="M140 156 C140 116 204 116 204 156 Z" fill="#38BDF8"/>
+  </g>
+  <!-- Dining Table with Family Emergency Plan Notebook -->
+  <rect x="64" y="236" width="512" height="28" rx="12" fill="#0B1E46"/>
+  <rect x="108" y="264" width="22" height="72" rx="6" fill="#1E3A8A"/>
+  <rect x="510" y="264" width="22" height="72" rx="6" fill="#1E3A8A"/>
+  <!-- Plan Notebook + Shield Badge -->
+  <rect x="234" y="204" width="172" height="36" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <circle cx="264" cy="222" r="10" fill="#059669"/>
+  <path d="M259 222 L263 226 L270 218" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="284" y="216" width="102" height="6" rx="3" fill="#93C5FD"/>
+  <rect x="284" y="226" width="76" height="5" rx="2.5" fill="#CBD5E1"/>
+</svg>

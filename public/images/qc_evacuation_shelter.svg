@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EFF6FF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1E46"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <!-- Covered Court Arch Roof -->
+  <path d="M0 92 Q320 12 640 92 L640 0 L0 0 Z" fill="url(#roof)"/>
+  <g stroke="#60A5FA" stroke-opacity="0.35" stroke-width="2">
+    <line x1="120" y1="54" x2="120" y2="260"/><line x1="520" y1="54" x2="520" y2="260"/>
+  </g>
+  <!-- Floor -->
+  <rect y="255" width="640" height="105" fill="#CBD5E1"/>
+  <rect y="255" width="640" height="8" fill="#93C5FD"/>
+  <!-- Modular Blue Family Tents (Philippine Evacuation Center Standard) -->
+  <g transform="translate(54,162)">
+    <rect x="0" y="24" width="136" height="82" rx="10" fill="#2563EB"/>
+    <path d="M0 32 L68 0 L136 32 Z" fill="#1D4ED8"/>
+    <rect x="44" y="48" width="48" height="58" rx="8" fill="#0B1E46"/>
+    <rect x="16" y="48" width="18" height="22" rx="4" fill="#BAE6FD"/>
+    <rect x="102" y="48" width="18" height="22" rx="4" fill="#BAE6FD"/>
+  </g>
+  <g transform="translate(210,162)">
+    <rect x="0" y="24" width="136" height="82" rx="10" fill="#3B82F6"/>
+    <path d="M0 32 L68 0 L136 32 Z" fill="#2563EB"/>
+    <rect x="44" y="48" width="48" height="58" rx="8" fill="#0F295C"/>
+    <rect x="16" y="48" width="18" height="22" rx="4" fill="#DBEAFE"/>
+    <rect x="102" y="48" width="18" height="22" rx="4" fill="#DBEAFE"/>
+  </g>
+  <!-- Medical & Assistance Desk -->
+  <g transform="translate(384,174)">
+    <rect x="0" y="34" width="190" height="60" rx="12" fill="#FFFFFF" stroke="#93C5FD" stroke-width="3"/>
+    <rect x="0" y="34" width="190" height="14" rx="6" fill="#1D4ED8"/>
+    <!-- Medical Cross Sign -->
+    <circle cx="95" cy="12" r="22" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"/>
+    <rect x="85" y="9" width="20" height="6" rx="2" fill="#059669"/>
+    <rect x="92" y="2" width="6" height="20" rx="2" fill="#059669"/>
+    <!-- Filipino Volunteer -->
+    <circle cx="48" cy="18" r="14" fill="#C68652"/>
+    <path d="M35 16 C35 4 61 4 61 16 Z" fill="#1E293B"/>
+    <!-- Water Dispenser -->
+    <rect x="148" y="-12" width="24" height="32" rx="8" fill="#38BDF8" opacity="0.8"/>
+    <rect x="146" y="18" width="28" height="18" rx="4" fill="#E2E8F0"/>
+  </g>
+  <!-- Safe Banner Pill -->
+  <rect x="218" y="98" width="204" height="32" rx="16" fill="#0B1E46"/>
+  <circle cx="240" cy="114" r="6" fill="#34D399"/>
+  <rect x="256" y="110" width="144" height="8" rx="4" fill="#DBEAFE"/>
+</svg>
